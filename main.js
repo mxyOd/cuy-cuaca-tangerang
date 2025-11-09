@@ -24,6 +24,7 @@ function getWeatherByCity(city) {
     fetch(URL)
         .then(response => response.json())
         .then(result => {
+
             // data dari API
             const location = result.location;
             const current = result.current;
