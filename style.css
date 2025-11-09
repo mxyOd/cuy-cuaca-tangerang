@@ -43,12 +43,12 @@ body[data-mode="night"] {
     inset: 0;
     padding: 10px;
     border-radius: 20px;
-    background-color: linear-gradient(135deg, #00cfff, #ffe15d);
+    background: linear-gradient(135deg, #00cfff, #ffe15d);
     -webkit-mask:
         linear-gradient(#fff 0 0) content-box,
         linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;
-    mask-composite: exlude;
+    mask-composite: exclude;
     z-index: -1;
     pointer-events: none;
 }
@@ -76,7 +76,7 @@ body[data-mode="night"] {
 }
 
 /* Weather Top */
-weather-top {
+.weather-top {
     display: flex;
     flex-direction: column;
     text-align: center;
