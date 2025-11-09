@@ -1,4 +1,4 @@
-const APIKEY = "5b3180921a8f4e75a32204402250611";
+const APIKEY = "a4b6af485f9b4d158d4164709250911";
 const city = document.querySelector(".city").textContent;
 
 function getIconEmoji(code, isNight) {
